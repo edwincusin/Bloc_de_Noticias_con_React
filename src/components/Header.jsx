@@ -9,6 +9,11 @@ function Header() {
             <nav>
                 <Link to='/'>Inicio</Link>
                 <Link to='/'>Noticias</Link>
+                <Link to='/'>Lo Último</Link>
+                <Link to='/'>Política</Link>
+                <Link to='/'>Economia</Link>
+                <Link to='/'>Seguridad</Link>
+                <Link to='/'>Internacionl</Link>
             </nav>
         </header>
     )
