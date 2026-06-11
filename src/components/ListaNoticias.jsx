@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import TarjetaNoticia from './TarjetaNoticia.jsx'
 
 function ListaNoticias() {
     const [noticias, setNoticias] = useState([]);
@@ -18,3 +19,5 @@ function ListaNoticias() {
         </div>
     );
 }
+
+export default ListaNoticias;
