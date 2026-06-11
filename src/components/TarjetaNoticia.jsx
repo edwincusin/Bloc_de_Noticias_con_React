@@ -1,16 +1,10 @@
-
-function TarjetaNoticia({info }) {
+function TarjetaNoticia({ info }) {
     return (
-        <div>
-            <div>
-                {info.id}
-            </div>
-            <div>
-                {info.title}
-            </div>
-            <div>
-                {info.body}
-            </div>
+        <div className="card">
+            <div className="card-id">N°{info.id}</div>
+            <div className="card-title">{info.title}</div>
+            <div className="card-body">{info.body}</div>
+            <button className="card-btn">Leer más...</button>
         </div>
     )
 }
